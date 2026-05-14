@@ -1,0 +1,13 @@
+# NIER prototype requirements
+# Core (required for stub mode / testing - no GPU needed)
+numpy>=1.24
+pillow>=10.0
+scipy>=1.10
+opencv-python>=4.8
+
+# Deep learning (required for real FOMM/TPSM inference)
+torch>=2.0
+torchvision>=0.15
+
+# Optional: networking
+# aiortc>=1.6   # for WebRTC transport (alternative to raw UDP)
